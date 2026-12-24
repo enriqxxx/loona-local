@@ -1,0 +1,18 @@
+# NUNCA al repo público: secretos del fabricante y código descompilado (derechos de autor)
+*.bks
+*.jks
+*.p12
+*.key
+ssl/
+apk/
+*.apk
+src/
+dex/
+strings.txt
+jadx.log
+*.log
+net_before.txt
+PROTOCOLO_LOONA.md
+__pycache__/
+*.pyc
+.venv/
